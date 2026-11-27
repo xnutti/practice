@@ -298,3 +298,69 @@
     border: 1px solid black;
     background: linear-gradient(to bottom, white 50%, red 50%);
 }
+
+ /* 1, 3, 4 */
+
+#elem17 {
+    position: relative;
+    top: 600px;;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    background: radial-gradient(white, #4169E1);
+}
+
+#elem18 {
+    position: relative;
+    top: 650px;;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    background: radial-gradient(at top, white, #4169E1);
+}
+
+#elem19 {
+    position: relative;
+    top: 700px;;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    background: radial-gradient(circle 100px at center, white, #4169E1);
+}
+
+#elem20 {
+    position: relative;
+    top: 750px;;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    background: radial-gradient(at 30px 30px, white 10px, #4169E1 40px);
+}
+
+#elem21 {
+    position: relative;
+    top: 800px;;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    background: radial-gradient(circle at center, black 5%, white 25%, green 40%)
+}
+
+#elem22 {
+    position: relative;
+    top: 850px;;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    background: radial-gradient(circle at center, green 25%, white 25%, white 45%, green 45%);
+}
+
+#elem23 {
+    position: relative;
+    top: 900px;;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    background: repeating-linear-gradient(to right, black 0, black 10px, white 10px, white 20px);;
+}
+
