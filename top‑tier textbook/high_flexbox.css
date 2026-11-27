@@ -1,0 +1,176 @@
+.parent1 {
+	display: flex;
+	flex-direction: column;
+	width: 300px;
+	height: 300px;
+	border: 1px solid red;
+}
+.child {
+	flex-basis: 100px;   
+	border: 1px solid green;
+}
+
+.parent2 {
+    position: relative;
+    top: 20px;
+	display: flex;
+	flex-direction: row;
+	width: 300px;
+	height: 300px;
+	border: 1px solid red;
+}
+.child1 {
+	flex-basis: 200px;   
+	border: 1px solid green;
+}
+
+.parent3 {
+    position: relative;
+    top: 40px;
+	display: flex;
+	flex-direction: column;
+	width: 300px;
+	height: 300px;
+	border: 1px solid red;
+}
+.child2 {
+    height: 300px;
+	flex-basis: 800px;   
+	border: 1px solid green;
+}
+
+.parent4 {
+    position: relative;
+    top: 60px;
+	display: flex;
+	width: 500px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child3 {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem1 {
+	width: 200px;
+	flex-grow: 3;
+}
+.elem2 {
+	width: 100px;
+	flex-grow: 1;
+}
+.elem3 {
+	width: 100px;
+	flex-grow: 1;
+}
+
+/* .parent4 {
+	display: flex;
+	width: 700px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child3 {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem1 {
+	width: 100px;
+	flex-grow: 1;
+}
+.elem2 {
+	width: 100px;
+	flex-grow: 2;
+}
+.elem3 {
+	width: 200px;
+	flex-grow: 3;
+}
+
+.parent4 {
+	display: flex;
+	width: 500px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child3 {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem1 {
+	width: 100px;
+	flex-grow: 1;
+}
+.elem2 {
+	width: 100px;
+	flex-grow: 1;
+}
+.elem3 {
+	width: 100px;
+	flex-grow: 1;
+}
+
+.parent {
+	display: flex;
+	width: 1000px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem1 {
+	width: 200px;
+	flex-grow: 1;
+}
+.elem2 {
+	width: 100px;
+	flex-grow: 2;
+}
+.elem3 {
+	width: 100px;
+	flex-grow: 4;
+}
+.elem4 {
+	width: 100px;
+	flex-grow: 3;
+} */
+
+
+.parent7 {
+    position: relative;
+    top: 80px;
+    display: flex;
+    width: 300px;
+    height: 150px;
+    border: 1px solid red;
+    margin-bottom: 40px;
+}
+
+.child7 {
+    width: 100px;
+    border: 1px solid green;
+    box-sizing: border-box;
+    height: 60px;
+    padding: 2px;
+    font-size: 14px;
+}
+
+.parent8 {
+    position: relative;
+    top: 100px;
+    display: flex;
+    width: 90%;
+    height: 200px;
+    border: 1px solid red;
+}
+
+.child8 {
+    width: 100px;
+    height: 180px;
+    border: 1px solid green;
+    box-sizing: border-box;
+    padding: 2px;
+    font-size: 18px;
+}
