@@ -306,3 +306,103 @@
     width: 100px;
     border: 1px solid green; 
 }
+
+.parent15 {
+    position: relative;
+    top: 240px;
+	display: flex;
+	width: 200px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child15 {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem151 {
+	width: 100px;
+	flex-shrink: 2;
+}
+.elem152 {
+	width: 100px;
+	flex-shrink: 1;
+}
+.elem153 {
+	width: 100px;
+	flex-shrink: 1;
+}
+
+.parent16 {
+    position: relative;
+    top: 260px;
+	display: flex;
+	width: 200px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child16 {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem161 {
+	width: 100px;
+	flex-shrink: 3;
+}
+.elem162 {
+	width: 100px;
+	flex-shrink: 2;
+}
+.elem163 {
+	width: 100px;
+	flex-shrink: 1;
+}
+
+.parent17 {
+    position: relative;
+    top: 280px;
+	display: flex;
+	width: 500px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child17 {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem17 {
+	width: 300px;
+	flex-shrink: 3;
+}
+.elem172 {
+	width: 200px;
+	flex-shrink: 2;
+}
+.elem173 {
+	width: 200px;
+	flex-shrink: 1;
+}
+.elem174 {
+	width: 200px;
+	flex-shrink: 1;
+}
+
+.parent18 {
+    position: relative;
+    top: 300px;
+    display: flex;
+    width: 900px;
+    height: 150px;
+    border: 1px solid red;
+}
+
+.child18 {
+    width: 200px;
+    flex-shrink: 1;
+    border: 1px solid green;
+    box-sizing: border-box;
+}
+
+.elem181 {
+    width: 400px;
+    flex-shrink: 2;
+}
