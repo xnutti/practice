@@ -406,3 +406,65 @@
     width: 400px;
     flex-shrink: 2;
 }
+
+/* переписать через свойство-сокращение flex-grow, flex-shrink, flex-basis */
+
+.child {
+	flex-basis: 100px;
+	flex-grow: 1;
+	flex-shrink: 2;
+}
+
+.child {
+	flex: 1 2 100px;
+}
+
+.child {
+	flex-shrink: 0.5;
+	flex-grow: 2;
+}
+
+.child {
+	flex: 2 0.5;
+}
+
+.child {
+	flex-shrink: 0.5;
+	flex-grow: 1;
+}
+
+.child {
+	flex: 1 0.5;
+}   
+
+/* теперь наоборот */
+
+.child {
+	flex: 1 2 200px;
+}
+
+.child {
+	flex-grow: 1;
+	flex-shrink: 2;
+	flex-basis: 200px;
+}
+
+.child {
+	flex: 2 0.7;
+}
+
+.child {
+	flex-grow: 2;
+	flex-shrink: 0.7;
+	flex-basis: 0%;
+}
+
+.child {
+	flex: 3;
+}
+
+.child {
+	flex-grow: 3;
+	flex-shrink: 1;
+	flex-basis: 0%;
+}
