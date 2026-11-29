@@ -76,3 +76,41 @@
     }
 }
 
+/* задача 4. перестроение блоков 2 */
+
+.parent4 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid #696989;
+}
+.parent4 > div {
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid green;
+}
+@media (max-width: 500px) {
+    .parent4 {
+        flex-direction: column;
+    }
+    .parent4 > div {
+        margin-bottom: 10px;
+    }
+}
+@media (min-width: 500px) {
+    .parent4 {
+        justify-content: space-between;
+    }
+    .parent4 .child1 {
+        width: 59%;
+    }
+    .parent4 .child2 {
+        width: 20%;
+    }
+    .parent4 .child3 {
+        width: 20%;
+    }
+}
+
