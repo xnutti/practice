@@ -445,3 +445,44 @@ img {
     border: 1px solid #696989;
 }
 
+/* задача 12. трёхколоночный макет: контент первым */
+
+#wrapper12 {
+    position: relative;
+    top: 20px;
+    width: 1000px;
+    margin: 30px auto;
+    border: 1px solid #696989;
+}
+#header12 {
+    height: 250px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#container12 {
+    display: flex;
+}
+#content12 {
+    width: 560px;
+    height: 700px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#left12 {
+    width: 200px;
+    margin-left: 20px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#right12 {
+    width: 200px;
+    margin-left: 20px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#footer12 {
+    height: 100px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+
