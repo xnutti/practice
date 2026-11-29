@@ -535,3 +535,29 @@ img {
     border: 1px solid #696989;
 }
 
+/* задача 14. теги секций */
+
+#content14 {
+    position: relative;
+    top: 20px;
+    width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#content14 h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+#content14 section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #696989;
+}
+#content14 h2 {
+    margin-bottom: 10px;
+}
+#content14 p {
+    margin-bottom: 5px;
+}
+
