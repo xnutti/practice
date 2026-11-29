@@ -1,0 +1,99 @@
+/* задача 1. неявные гриды */
+
+.parent1 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: 50px 50px 50px;
+    grid-template-rows: 50px 50px 50px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent1 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent1 > .child:nth-child(1) {
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+}
+.parent1 > .child:nth-child(2) {
+    grid-row: 2 / 3;
+    grid-column: 2 / 3;
+}
+.parent1 > .child:nth-child(3) {
+    grid-row: 3 / 4;
+    grid-column: 3 / 4;
+}
+.parent1 > .child:nth-child(4) {
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+}
+.parent1 > .child:nth-child(5) {
+    grid-row: 5 / 6;
+    grid-column: 2 / 3;
+}
+.parent1 > .child:nth-child(6) {
+    grid-row: 6 / 7;
+    grid-column: 3 / 4;
+}
+
+/* задача 2. размеры неявных гридов */
+
+.parent2 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: 50px 50px 50px;
+    grid-template-rows: 50px 50px 50px;
+    grid-auto-columns: 80px;
+    grid-auto-rows: 80px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent2 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent2 > .child:nth-child(1) {
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+}
+.parent2 > .child:nth-child(2) {
+    grid-row: 2 / 3;
+    grid-column: 2 / 3;
+}
+.parent2 > .child:nth-child(3) {
+    grid-row: 3 / 4;
+    grid-column: 3 / 4;
+}
+.parent2 > .child:nth-child(4) {
+    grid-row: 1 / 2;
+    grid-column: 2 / 3;
+}
+.parent2 > .child:nth-child(5) {
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+}
+.parent2 > .child:nth-child(6) {
+    grid-row: 4 / 5;
+    grid-column: 4 / 5;
+}
+.parent2 > .child:nth-child(7) {
+    grid-row: 4 / 5;
+    grid-column: 5 / 6;
+}
+.parent2 > .child:nth-child(8) {
+    grid-row: 5 / 6;
+    grid-column: 4 / 5;
+}
+.parent2 > .child:nth-child(9) {
+    grid-row: 5 / 6;
+    grid-column: 5 / 6;
+}
