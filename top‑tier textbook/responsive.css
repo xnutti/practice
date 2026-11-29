@@ -381,3 +381,46 @@
     }
 }
 
+/* задача 11. плиточка с отступом 20px */
+
+.parent11 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 20px auto;
+    border: 1px solid #696989;
+}
+.parent11 > .child {
+    box-sizing: border-box;
+    height: 100px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid green;
+}
+@media (max-width: 700px) {
+    .parent11 > .child {
+        width: calc(100% / 2 - 20px / 2);
+    }
+    .parent11 > .child:not(:nth-child(2n)) {
+        margin-right: 20px;
+    }
+}
+@media (min-width: 700px) and (max-width: 1200px) {
+    .parent11 > .child {
+        width: calc(100% / 4 - 20px * 3 / 4);
+    }
+    .parent11 > .child:not(:nth-child(4n)) {
+        margin-right: 20px;
+    }
+}
+@media (min-width: 1200px) {
+    .parent11 > .child {
+        width: calc(100% / 8 - 20px * 7 / 8);
+    }
+    .parent11 > .child:not(:nth-child(8n)) {
+        margin-right: 20px;
+    }
+}
+
