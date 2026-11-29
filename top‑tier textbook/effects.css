@@ -369,3 +369,68 @@
     animation: bouncing 5s infinite;
 }
 
+/* задача 18. поворот элемента */
+
+#elem18 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+#elem18:hover {
+    transform: rotate(45deg);
+}
+
+/* задача 19. увеличение элемента */
+
+#elem19 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+#elem19:hover {
+    transform: scale(1.5);
+}
+
+/* задача 20. наклон элемента */
+
+#elem20 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+#elem20:hover {
+    transform: skew(45deg);
+}
+
+/* задача 21. сдвиг по горизонтали */
+
+#elem21 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+#elem21:hover {
+    transform: translateX(50px);
+}
+
+/* задача 22. сдвиг по горизонтали и вертикали */
+
+#elem22 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+#elem22:hover {
+    transform: translate(-50px, -50px);
+}
+
