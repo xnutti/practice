@@ -1,0 +1,37 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+img {
+    max-width: 100%;
+}
+
+/* задача 1. горизонтальное меню */
+
+#menu1 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+}
+#menu1 a {
+    box-sizing: border-box;
+    margin-right: 10px;
+    padding: 10px 25px;
+    font: 16px Arial;
+    text-decoration: none;
+    color: white;
+    border: 1px solid #16A177;
+    background-color: #16A177;
+}
+#menu1 a:hover, #menu1 a.active {
+    color: #16A177;
+    background-color: white;
+}
+
