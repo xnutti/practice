@@ -17,3 +17,27 @@
     }
 }
 
+/* задача 2. медиазапрос от 0 до 500px */
+
+.parent2 {
+    position: relative;
+    top: 20px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid #696989;
+}
+.parent2 p {
+    font-size: 15px;
+}
+@media (min-width: 500px) and (max-width: 900px) {
+    .parent2 p {
+        font-size: 20px;
+    }
+}
+@media (min-width: 900px) {
+    .parent2 p {
+        font-size: 30px;
+    }
+}
+
