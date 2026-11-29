@@ -114,3 +114,57 @@
     }
 }
 
+/* задача 5. перестроение блоков 3 */
+
+.parent5 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid #696989;
+}
+.parent5 > div {
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid green;
+}
+@media (max-width: 500px) {
+    .parent5 {
+        flex-direction: column;
+    }
+    .parent5 > div {
+        margin-bottom: 10px;
+    }
+}
+@media (min-width: 500px) and (max-width: 900px) {
+    .parent5 {
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    .parent5 .child1 {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .parent5 .child2 {
+        width: 49.2%;
+    }
+    .parent5 .child3 {
+        width: 49.2%;
+    }
+}
+@media (min-width: 900px) {
+    .parent5 {
+        justify-content: space-between;
+    }
+    .parent5 .child1 {
+        width: 58%;
+    }
+    .parent5 .child2 {
+        width: 20%;
+    }
+    .parent5 .child3 {
+        width: 20%;
+    }
+}
+
