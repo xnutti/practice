@@ -41,3 +41,38 @@
     }
 }
 
+/* задача 3. перестроение блоков 1 */
+
+.parent3 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid #696989;
+}
+.parent3 > div {
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px solid green;
+}
+@media (max-width: 500px) {
+    .parent3 {
+        flex-direction: column;
+    }
+    .parent3 > div {
+        margin-bottom: 10px;
+    }
+}
+@media (min-width: 500px) {
+    .parent3 {
+        justify-content: space-between;
+    }
+    .parent3 .child1 {
+        width: 69%;
+    }
+    .parent3 .child2 {
+        width: 30%;
+    }
+}
+
