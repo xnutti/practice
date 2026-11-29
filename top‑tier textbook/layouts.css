@@ -328,3 +328,38 @@ img {
     border: 1px solid #696989;
 }
 
+/* задача 9. двухколоночный макет: сайдбар справа */
+
+#wrapper9 {
+    position: relative;
+    top: 20px;
+    width: 1200px;
+    margin: 30px auto;
+    border: 1px solid #696989;
+}
+#header9 {
+    height: 250px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#container9 {
+    display: flex;
+}
+#content9 {
+    width: 860px;
+    height: 900px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#sidebar9 {
+    width: 300px;
+    margin-left: 40px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#footer9 {
+    height: 100px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+
