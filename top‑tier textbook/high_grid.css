@@ -1224,3 +1224,57 @@
     border: 1px solid #696989;
     box-sizing: border-box;
 }
+
+/* задача 48. сокращенная запись grid: repeat(6, 1fr) / 1fr 1fr */
+
+.parent48 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid: repeat(6, 1fr) / 1fr 1fr;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 600px;
+    height: 400px;
+}
+.parent48 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 49. сокращенная запись grid: repeat(2, 1fr) 2fr 3fr / 1fr 2fr 3fr */
+
+.parent49 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid: repeat(2, 1fr) 2fr 3fr / 1fr 2fr 3fr;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 600px;
+    height: 400px;
+}
+.parent49 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 50. сокращенная запись grid: 1fr 1fr 2fr / 4fr 1fr 2fr 1fr */
+
+.parent50 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid: 1fr 1fr 2fr / 4fr 1fr 2fr 1fr;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 600px;
+    height: 400px;
+}
+.parent50 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
