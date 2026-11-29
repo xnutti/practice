@@ -79,3 +79,47 @@ img {
     background-color: #16785C;
 }
 
+/* задача 4. одноколоночный макет: статья */
+
+#wrapper4 {
+    position: relative;
+    top: 20px;
+    width: 700px;
+    margin: 30px auto;
+    text-align: justify;
+    border: 1px solid #696989;
+}
+#menu4 {
+    display: flex;
+    margin-bottom: 20px;
+    background-color: #484848;
+}
+#menu4 a {
+    padding: 10px 25px;
+    text-decoration: none;
+    color: #fff;
+    font: bold 14px Arial;
+}
+#menu4 a:hover, #menu4 a.active {
+    color: #484848;
+    background-color: #fff;
+}
+#content4 h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+#content4 p {
+    padding: 0 10px;
+    margin-bottom: 5px;
+    font: 17px/20px "Times New Roman";
+}
+#content4 a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+#content4 a:hover {
+    color: green;
+    text-decoration: underline;
+}
+
