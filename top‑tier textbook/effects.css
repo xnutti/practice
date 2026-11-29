@@ -604,3 +604,106 @@
     animation: anim10 8s linear infinite, anim11 8s linear infinite;
 }
 
+/* задача 33. меню: поворот и увеличение ссылок */
+
+#menu1 {
+    display: flex;
+}
+
+#menu1 a {
+    padding: 15px;
+    margin: 3px;
+    color: blue;
+    text-decoration: none;
+    background-color: white;
+    border: 1px solid blue;
+    transition: transform 1s;
+}
+
+#menu1 a:hover, #menu1 a.active {
+    transform: rotate(10deg) scale(1.1);
+}
+
+/* задача 34. наклонённое меню и увеличение ссылок */
+
+#menu2 {
+    display: flex;
+    margin-bottom: 100px;
+    transform: rotate(-5deg);
+    transform-origin: top right;
+}
+
+#menu2 a {
+    padding: 15px;
+    margin: 3px;
+    color: blue;
+    text-decoration: none;
+    border: 1px solid blue;
+    background-color: white;
+    transition: transform 1s;
+}
+
+#menu2 a:hover {
+    transform: scale(1.2) skew(-7deg);
+}
+
+/* задача 35. скошенные ссылки и увеличение */
+
+#menu3 {
+    display: flex;
+}
+
+#menu3 a {
+    padding: 15px;
+    margin: 3px;
+    color: blue;
+    text-decoration: none;
+    border: 1px solid blue;
+    background-color: white;
+    transition: transform .3s;
+    transform: skew(-7deg);
+}
+
+#menu3 a:hover {
+    transform: skew(-7deg) scale(1.3);
+    z-index: 1;
+}
+
+/* задача 36. фиксированная повёрнутая кнопка на странице */
+
+#wrapper3 {
+    width: 300px;
+    margin: 30px auto;
+    text-align: justify;
+    font: 17px/1.3 Arial;
+    hyphens: auto;
+}
+
+#elem36 {
+    position: fixed;
+    top: 250px;
+    right: 0;
+    padding: 10px 30px;
+    border: 1px solid gray;
+    background-color: white;
+    text-decoration: none;
+    color: blue;
+    font: 19px Arial;
+    transform: rotate(90deg);
+    transform-origin: top right;
+}
+
+#elem36:hover {
+    border-color: black;
+}
+
+/* задача 37. наклон текста */
+
+#wrapper4 {
+    width: 300px;
+    margin: 30px auto;
+    text-align: justify;
+    font: 17px/1.3 Arial;
+    hyphens: auto;
+    transform: skew(3deg);
+}
