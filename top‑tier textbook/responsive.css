@@ -338,3 +338,46 @@
     }
 }
 
+/* задача 10. плиточка с отступом 0.75% */
+
+.parent10 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 20px auto;
+    border: 1px solid #696989;
+}
+.parent10 > .child {
+    box-sizing: border-box;
+    height: 100px;
+    padding: 20px;
+    margin-bottom: 0.75%;
+    border: 1px solid green;
+}
+@media (max-width: 700px) {
+    .parent10 > .child {
+        width: calc(100% / 2 - 0.75% / 2);
+    }
+    .parent10 > .child:not(:nth-child(2n)) {
+        margin-right: 0.75%;
+    }
+}
+@media (min-width: 700px) and (max-width: 1200px) {
+    .parent10 > .child {
+        width: calc(100% / 4 - 0.75% * 3 / 4);
+    }
+    .parent10 > .child:not(:nth-child(4n)) {
+        margin-right: 0.75%;
+    }
+}
+@media (min-width: 1200px) {
+    .parent10 > .child {
+        width: calc(100% / 8 - 0.75% * 7 / 8);
+    }
+    .parent10 > .child:not(:nth-child(8n)) {
+        margin-right: 0.75%;
+    }
+}
+
