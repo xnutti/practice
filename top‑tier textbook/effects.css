@@ -434,3 +434,173 @@
     transform: translate(-50px, -50px);
 }
 
+/* задача 23. точка поворота: правый нижний угол */
+
+#elem23 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right bottom;
+}
+
+#elem23:hover {
+    transform: rotate(45deg);
+}
+
+/* задача 24. точка поворота: левый нижний угол */
+
+#elem24 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: left bottom;
+}
+
+#elem24:hover {
+    transform: rotate(45deg);
+}
+
+/* задача 25. точка поворота: центр */
+
+#elem25 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: center center;
+}
+
+#elem25:hover {
+    transform: rotate(45deg);
+}
+
+/* задача 26. точка поворота: правый верхний угол */
+
+#elem26 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: top right;
+}
+
+#elem26:hover {
+    transform: rotate(-45deg);
+}
+
+/* задача 27. точка увеличения: правый нижний угол */
+
+#elem27 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right bottom;
+}
+
+#elem27:hover {
+    transform: scale(1.5);
+}
+
+/* задача 28. точка увеличения: правый верхний угол */
+
+#elem28 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right top;
+}
+
+#elem28:hover {
+    transform: scale(1.5);
+}
+
+/* задача 29. точка наклона: правый нижний угол */
+
+#elem29 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right bottom;
+}
+
+#elem29:hover {
+    transform: skew(45deg);
+}
+
+/* задача 30. точка наклона: правый верхний угол */
+
+#elem30 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right top;
+}
+
+#elem30:hover {
+    transform: skew(45deg);
+}
+
+/* задача 31. точка наклона: левый нижний угол */
+
+#elem31 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: left bottom;
+}
+
+#elem31:hover {
+    transform: skew(45deg);
+}
+
+/* задача 32. вращение и смена цвета вокруг центра */
+
+@keyframes anim10 {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes anim11 {
+    0% {
+        background-color: white;
+    }
+    50% {
+        background-color: red;
+    }
+    100% {
+        background-color: white;
+    }
+}
+
+#wrapper2 {
+    position: relative;
+    margin: 150px auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 1px solid red;
+}
+
+#elem32 {
+    position: absolute;
+    top: 75px;
+    left: 150%;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid red;
+    transform-origin: -200px center;
+    animation: anim10 8s linear infinite, anim11 8s linear infinite;
+}
+
