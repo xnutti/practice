@@ -145,3 +145,25 @@ code {
     border-left: 3px solid #696989;
 }
 
+/* задача 11. библиотека сброса Эрика Мейера */
+
+#elem11 {
+    position: relative;
+    top: 20px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    border: 1px solid #696989;
+}
+#elem11 pre {
+    margin: 15px 0;
+    padding: 15px;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.4;
+    background-color: #f7f7f7;
+    border-left: 3px solid #696989;
+}
+
