@@ -544,3 +544,339 @@
     border: 1px solid #696989;
     box-sizing: border-box;
 }
+
+/* задача 24. элемент по горизонтали: начало */
+
+.parent24 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent24 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent24 > .elem2 {
+    justify-self: start;
+}
+
+/* задача 25. элемент по горизонтали: центр */
+
+.parent25 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent25 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent25 > .elem3 {
+    justify-self: center;
+}
+
+/* задача 26. элемент по горизонтали: конец */
+
+.parent26 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent26 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent26 > .elem5 {
+    justify-self: end;
+}
+
+/* задача 27. элемент по вертикали: начало */
+
+.parent27 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent27 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent27 > .elem3 {
+    align-self: start;
+}
+
+/* задача 28. элемент по вертикали: центр */
+
+.parent28 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent28 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent28 > .elem2 {
+    align-self: center;
+}
+
+/* задача 29. элемент по вертикали: конец и начало */
+
+.parent29 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent29 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent29 > .elem4 {
+    align-self: end;
+}
+.parent29 > .elem5 {
+    align-self: start;
+}
+
+/* задача 30. элемент по обеим осям: начало и центр */
+
+.parent30 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent30 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent30 > .elem2 {
+    justify-self: start;
+    align-self: center;
+}
+
+/* задача 31. элемент по обеим осям: центр и конец */
+
+.parent31 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent31 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent31 > .elem3 {
+    justify-self: center;
+    align-self: end;
+}
+
+/* задача 32. элемент по обеим осям: конец и центр */
+
+.parent32 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent32 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent32 > .elem4 {
+    justify-self: end;
+    align-self: center;
+}
+
+/* задача 33. элемент по обеим осям: пятый и шестой */
+
+.parent33 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent33 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent33 > .elem5 {
+    justify-self: start;
+    align-self: start;
+}
+.parent33 > .elem6 {
+    justify-self: end;
+    align-self: center;
+}
+
+/* задача 34. элемент: сокращение center start */
+
+.parent34 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent34 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent34 > .elem1 {
+    place-self: center start;
+}
+
+/* задача 35. элемент: сокращение center end */
+
+.parent35 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent35 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent35 > .elem3 {
+    place-self: center end;
+}
+
+/* задача 36. элемент: сокращение end center */
+
+.parent36 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent36 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent36 > .elem5 {
+    place-self: end center;
+}
+
+/* задача 37. элемент: сокращение end start и start center */
+
+.parent37 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent37 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+.parent37 > .elem2 {
+    place-self: end start;
+}
+.parent37 > .elem4 {
+    place-self: start center;
+}
