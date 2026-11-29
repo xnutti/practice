@@ -641,3 +641,101 @@ img {
     border-top: 1px solid #696989;
 }
 
+/* задача 16. практика: сайт о мёде */
+
+#site16 {
+    position: relative;
+    top: 20px;
+    margin-bottom: 40px;
+    background-color: #EBEBEB;
+    font-family: sans-serif;
+}
+#site16 h1, #site16 h2, #site16 p, #site16 ul {
+    margin: 0;
+    padding: 0;
+}
+#site16 header {
+    background-color: #F8AA03;
+}
+#menu16 {
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    width: 890px;
+    margin: 0 auto;
+    padding-left: 20px;
+}
+#menu16 a {
+    margin-right: 20px;
+    font-size: 18px;
+    color: #ffffff;
+    text-decoration: none;
+}
+#menu16 a:hover, #menu16 a.active {
+    text-decoration: underline;
+}
+#site16 .wrapper16 {
+    width: 890px;
+    margin: 0 auto;
+    display: flex;
+}
+#site16 main {
+    text-align: justify;
+    width: 530px;
+    background-color: #ffffff;
+    padding: 20px 10px 20px 20px;
+}
+#site16 main h1 {
+    font-size: 21px;
+}
+#site16 main h2 {
+    font-size: 19px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+#site16 main p {
+    margin: 10px 0;
+}
+#site16 main img {
+    width: 100%;
+    height: auto;
+}
+#site16 aside {
+    width: 360px;
+    background-color: #ffffff;
+    padding: 20px 20px 20px 10px;
+}
+#site16 aside h2 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+#site16 aside p, #site16 aside li {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 10px;
+}
+#site16 aside ul {
+    list-style-type: none;
+}
+#site16 .price16 {
+    margin-top: 10px;
+    width: 100%;
+    border-collapse: collapse;
+}
+#site16 .price16 td, #site16 .price16 th {
+    padding: 5px;
+    border: 1px solid #000000;
+    text-align: center;
+}
+#site16 .price16 th {
+    background-color: #EBEBEB;
+}
+#site16 footer.wrapper16 {
+    color: #ffffff;
+    display: flex;
+    min-height: 75px;
+    align-items: center;
+    justify-content: center;
+    background-color: #F8AA03;
+}
+
