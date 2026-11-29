@@ -111,3 +111,15 @@ code {
     border: 1px solid #696989;
 }
 
+/* задача 9. поддержка grid */
+
+#elem9 {
+    position: relative;
+    top: 20px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    border: 1px solid #696989;
+}
+
