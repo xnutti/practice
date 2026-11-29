@@ -120,3 +120,135 @@
     outline: none;
 }
 
+/* задача 9. анимация движения */
+
+@keyframes anim1 {
+    from {
+        margin-left: 3px;
+    }
+    to {
+        margin-left: 500px;
+    }
+}
+
+#elem9 {
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+    animation: anim1 4s infinite;
+}
+
+/* задача 10. анимация фона */
+
+@keyframes anim2 {
+    from {
+        background-color: white;
+    }
+    to {
+        background-color: red;
+    }
+}
+
+#elem10 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid red;
+    animation: anim2 4s infinite;
+}
+
+/* задача 11. анимация по квадрату */
+
+@keyframes anim3 {
+    0% {
+        left: 0;
+        top: 0;
+    }
+    25% {
+        left: 300px;
+        top: 0;
+    }
+    50% {
+        left: 300px;
+        top: 300px;
+    }
+    75% {
+        left: 0;
+        top: 300px;
+    }
+    100% {
+        left: 0;
+        top: 0;
+    }
+}
+
+#elem11 {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+    animation: anim3 8s linear infinite;
+}
+
+/* задача 12. две анимации одновременно */
+
+@keyframes anim4 {
+    0% {
+        left: 0;
+        top: 0;
+    }
+    25% {
+        left: 300px;
+        top: 0;
+    }
+    50% {
+        left: 300px;
+        top: 300px;
+    }
+    75% {
+        left: 0;
+        top: 300px;
+    }
+    100% {
+        left: 0;
+        top: 0;
+    }
+}
+
+@keyframes anim5 {
+    0% {
+        background-color: white;
+    }
+    50% {
+        background-color: red;
+    }
+    100% {
+        background-color: white;
+    }
+}
+
+#elem12 {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+    animation: anim4 8s linear infinite, anim5 2s linear infinite;
+}
+
+/* задача 13. анимация с alternate */
+
+@keyframes anim6 {
+    from {
+        margin-left: 0%;
+    }
+    to {
+        margin-left: 50%;
+    }
+}
+
+#elem13 {
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+    animation: anim6 2s infinite alternate;
+}
+
