@@ -234,3 +234,41 @@
     }
 }
 
+/* задача 7. плиточка с calc */
+
+.parent7 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 20px auto;
+    border: 1px solid #696989;
+}
+.parent7 > .child {
+    box-sizing: border-box;
+    height: 100px;
+    padding: 20px;
+    border: 1px solid green;
+}
+@media (max-width: 400px) {
+    .parent7 > .child {
+        width: 100%;
+    }
+}
+@media (min-width: 400px) and (max-width: 700px) {
+    .parent7 > .child {
+        width: calc(100% / 2);
+    }
+}
+@media (min-width: 700px) and (max-width: 1000px) {
+    .parent7 > .child {
+        width: calc(100% / 3);
+    }
+}
+@media (min-width: 1000px) {
+    .parent7 > .child {
+        width: calc(100% / 4);
+    }
+}
+
