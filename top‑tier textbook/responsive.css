@@ -305,3 +305,36 @@
     }
 }
 
+/* задача 9. плиточка 6-3-1 */
+
+.parent9 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 20px auto;
+    border: 1px solid #696989;
+}
+.parent9 > .child {
+    box-sizing: border-box;
+    height: 100px;
+    padding: 20px;
+    border: 1px solid green;
+}
+@media (max-width: 700px) {
+    .parent9 > .child {
+        width: 100%;
+    }
+}
+@media (min-width: 700px) and (max-width: 1200px) {
+    .parent9 > .child {
+        width: calc(100% / 3);
+    }
+}
+@media (min-width: 1200px) {
+    .parent9 > .child {
+        width: calc(100% / 6);
+    }
+}
+
