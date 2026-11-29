@@ -1,0 +1,122 @@
+/* задача 1. переход фона */
+
+#elem1 {
+    width: 300px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid red;
+    transition: background 1s ease-out;
+}
+
+#elem1:hover {
+    background-color: red;
+}
+
+/* задача 2. переход цвета и фона */
+
+#elem2 {
+    width: 300px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid red;
+    color: red;
+    transition: all 1s ease-out;
+}
+
+#elem2:hover {
+    color: white;
+    background-color: red;
+}
+
+/* задача 3. переход ширины */
+
+#elem3 {
+    width: 300px;
+    height: 100px;
+    border: 1px solid red;
+    transition: all 1s ease-out;
+}
+
+#elem3:hover {
+    width: 100%;
+}
+
+/* задача 4. переход ширины и отступа */
+
+#elem4 {
+    width: 300px;
+    height: 100px;
+    border: 1px solid red;
+    transition: all 1s ease-out;
+}
+
+#elem4:hover {
+    width: 70%;
+    margin-left: 10%;
+}
+
+/* задача 5. переход с задержкой */
+
+#elem5 {
+    width: 300px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid red;
+    transition: all 1s ease-out 2s;
+}
+
+#elem5:hover {
+    width: 70%;
+}
+
+/* задача 6. переход с cubic-bezier */
+
+#elem6 {
+    width: 300px;
+    height: 100px;
+    border: 1px solid red;
+    transition: width 3s cubic-bezier(.2, -0.4, 0, .81);
+}
+
+#elem6:hover {
+    width: 90%;
+}
+
+/* задача 7. transition при фокусе */
+
+#elem7 {
+    width: 300px;
+    height: 30px;
+    padding: 0 5px;
+    border: 1px solid black;
+    border-radius: 2px;
+    box-sizing: border-box;
+    transition: all 1s ease-out;
+}
+
+#elem7:focus {
+    width: 500px;
+    border: 1px solid blue;
+    color: blue;
+    outline: none;
+}
+
+/* задача 8. transition с тенью при фокусе */
+
+#elem8 {
+    width: 300px;
+    height: 30px;
+    padding: 0 5px;
+    border: 1px solid black;
+    border-radius: 2px;
+    box-sizing: border-box;
+    transition: all 1s ease-out;
+}
+
+#elem8:focus {
+    border: 1px solid blue;
+    box-shadow: 0 0 5px blue;
+    color: blue;
+    outline: none;
+}
+
