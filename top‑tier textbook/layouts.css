@@ -59,3 +59,23 @@ img {
     background-color: white;
 }
 
+/* задача 3. меню с общим фоном */
+
+#menu3 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+    background-color: #16A177;
+}
+#menu3 a {
+    padding: 15px 40px;
+    font: 16px Arial;
+    text-decoration: none;
+    color: white;
+}
+#menu3 a:hover, #menu3 a.active {
+    background-color: #16785C;
+}
+
