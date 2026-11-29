@@ -289,3 +289,258 @@
     border: 1px solid #696989;
     box-sizing: border-box;
 }
+
+/* задача 12. ячейки по горизонтали: начало */
+
+.parent12 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-items: start;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent12 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 13. ячейки по горизонтали: центр */
+
+.parent13 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-items: center;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent13 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 14. ячейки по горизонтали: конец */
+
+.parent14 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-items: end;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent14 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 15. ячейки по вертикали: начало */
+
+.parent15 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    align-items: start;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent15 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 16. ячейки по вертикали: центр */
+
+.parent16 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent16 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 17. ячейки по вертикали: конец */
+
+.parent17 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    align-items: end;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent17 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 18. ячейки по обеим осям: начало и центр */
+
+.parent18 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-items: start;
+    align-items: center;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent18 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 19. ячейки по обеим осям: центр и начало */
+
+.parent19 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-items: center;
+    align-items: start;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent19 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 20. ячейки по обеим осям: конец и центр */
+
+.parent20 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-items: end;
+    align-items: center;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent20 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 21. ячейки: сокращение center start */
+
+.parent21 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    place-items: center start;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent21 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 22. ячейки: сокращение center center */
+
+.parent22 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    place-items: center center;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent22 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 23. ячейки: сокращение start end */
+
+.parent23 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    place-items: start end;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent23 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
