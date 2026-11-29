@@ -739,3 +739,125 @@ img {
     background-color: #F8AA03;
 }
 
+/* задача 17. практика: сайт с сайдбаром и футером */
+
+#site17 {
+    position: relative;
+    top: 20px;
+    margin-top: 40px;
+    background-color: #EBEBEB;
+    font-family: sans-serif;
+}
+#site17 header, #site17 footer {
+    background-color: #242424;
+    color: #ffffff;
+}
+#site17 nav {
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    width: 1100px;
+    margin: 0 auto;
+}
+#site17 nav a {
+    display: block;
+    padding: 0 20px;
+    font-size: 19px;
+    color: #ffffff;
+    text-decoration: none;
+}
+#site17 nav a:hover, #site17 nav a.active {
+    background-color: #585858;
+    line-height: 50px;
+}
+#site17 .wrapper17 {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    width: 1100px;
+    margin: 0 auto;
+}
+#site17 aside {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px 0 20px;
+}
+#site17 aside h2 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+#site17 aside p, #site17 aside li {
+    font-size: 13px;
+    text-align: justify;
+    margin: 0 0 10px 0;
+}
+#site17 aside img {
+    width: 270px;
+    height: 168px;
+    object-fit: cover;
+    margin: 10px 0;
+}
+#site17 main {
+    min-height: 600px;
+    padding: 20px 0;
+    text-align: justify;
+    width: 495px;
+}
+#site17 main h1 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+#site17 main h2 {
+    font-size: 19px;
+    margin: 20px 0 10px;
+}
+#site17 main p {
+    font-size: 13px;
+    margin: 10px 0;
+}
+#site17 main img {
+    width: 100%;
+    height: auto;
+}
+#site17 footer {
+    display: flex;
+    flex-direction: column;
+    min-height: 281px;
+    font-size: 13px;
+    text-align: center;
+}
+#site17 .footer-center17 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 1100px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+#site17 .footer-wrp17 {
+    width: 250px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    padding: 0 10px;
+    background-color: #EBEBEB;
+    color: #000000;
+}
+#site17 .footer-wrp17 h2 {
+    margin: 15px 0 10px 0;
+    font-size: 17px;
+}
+#site17 .footer-wrp17 p {
+    margin: 5px 0;
+    font-size: 12px;
+}
+#site17 .footer-wrp17 hr {
+    width: 100%;
+}
+#site17 .copyright17 {
+    min-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
