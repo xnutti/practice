@@ -272,3 +272,36 @@
     }
 }
 
+/* задача 8. плиточка 4-2-1 */
+
+.parent8 {
+    position: relative;
+    top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 20px auto;
+    border: 1px solid #696989;
+}
+.parent8 > .child {
+    box-sizing: border-box;
+    height: 100px;
+    padding: 20px;
+    border: 1px solid green;
+}
+@media (max-width: 600px) {
+    .parent8 > .child {
+        width: 100%;
+    }
+}
+@media (min-width: 600px) and (max-width: 900px) {
+    .parent8 > .child {
+        width: 50%;
+    }
+}
+@media (min-width: 900px) {
+    .parent8 > .child {
+        width: 25%;
+    }
+}
+
