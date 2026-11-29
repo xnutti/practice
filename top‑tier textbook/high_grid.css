@@ -97,3 +97,195 @@
     grid-row: 5 / 6;
     grid-column: 5 / 6;
 }
+
+/* задача 3. содержимое по горизонтали: начало */
+
+.parent3 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-content: start;
+    grid-template-columns: 100px 100px;
+    grid-template-rows: repeat(3, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent3 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 4. содержимое по горизонтали: центр */
+
+.parent4 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent4 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 5. содержимое по горизонтали: конец */
+
+.parent5 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-content: end;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 300px;
+}
+.parent5 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 6. содержимое по вертикали: начало */
+
+.parent6 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    align-content: start;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 100px);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent6 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 7. содержимое по вертикали: центр */
+
+.parent7 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    align-content: center;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 100px);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent7 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 8. содержимое по вертикали: конец */
+
+.parent8 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    align-content: end;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 100px);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent8 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 9. содержимое по обеим осям: начало и центр */
+
+.parent9 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-content: start;
+    align-content: center;
+    grid-template-columns: 100px 100px;
+    grid-template-rows: repeat(3, 80px);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent9 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 10. содержимое по обеим осям: центр и конец */
+
+.parent10 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-content: center;
+    align-content: end;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 80px);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent10 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
+
+/* задача 11. содержимое по обеим осям: конец и центр */
+
+.parent11 {
+    position: relative;
+    top: 20px;
+    display: grid;
+    justify-content: end;
+    align-content: center;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 80px);
+    grid-gap: 10px;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 400px;
+    height: 400px;
+}
+.parent11 > .child {
+    padding: 10px;
+    border: 1px solid #696989;
+    box-sizing: border-box;
+}
