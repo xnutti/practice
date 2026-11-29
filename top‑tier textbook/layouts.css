@@ -561,3 +561,83 @@ img {
     margin-bottom: 5px;
 }
 
+/* задача 15. секции в полном макете */
+
+#wrapper15 {
+    position: relative;
+    top: 20px;
+    width: 1000px;
+    margin: 30px auto;
+    border: 1px solid #696989;
+}
+#wrapper15 > header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 120px;
+    padding: 20px;
+    border-bottom: 1px solid #696989;
+}
+#logo15 img {
+    display: block;
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+}
+#menu15 {
+    display: flex;
+}
+#menu15 a {
+    margin-left: 10px;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #696989;
+}
+#menu15 a:hover {
+    color: white;
+    background-color: #696989;
+}
+#container15 {
+    display: flex;
+}
+#left15, #right15 {
+    width: 200px;
+    padding: 15px;
+}
+#left15 {
+    border-right: 1px solid #696989;
+}
+#right15 {
+    border-left: 1px solid #696989;
+}
+#left15 section, #right15 section {
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #696989;
+}
+#content15 {
+    flex: 1;
+    padding: 20px;
+}
+#content15 h1 {
+    margin-bottom: 15px;
+}
+#content15 section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #696989;
+}
+#content15 h2 {
+    margin-bottom: 10px;
+}
+#content15 section div {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px dashed #696989;
+}
+#wrapper15 > footer {
+    padding: 20px;
+    border-top: 1px solid #696989;
+}
+
