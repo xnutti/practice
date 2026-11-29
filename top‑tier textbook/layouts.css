@@ -486,3 +486,52 @@ img {
     border: 1px solid #696989;
 }
 
+/* задача 13. основные теги макета */
+
+#wrapper13 {
+    position: relative;
+    top: 20px;
+    width: 1200px;
+    margin: 30px auto;
+    border: 1px solid #696989;
+}
+#wrapper13 header {
+    height: 250px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#wrapper13 nav {
+    display: flex;
+}
+#wrapper13 nav a {
+    margin-right: 10px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #696989;
+}
+#wrapper13 nav a:hover {
+    color: white;
+    background-color: #696989;
+}
+#container13 {
+    display: flex;
+}
+#wrapper13 aside {
+    width: 300px;
+    margin-right: 40px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#wrapper13 main {
+    width: 860px;
+    height: 900px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+#wrapper13 footer {
+    height: 100px;
+    padding: 20px;
+    border: 1px solid #696989;
+}
+
