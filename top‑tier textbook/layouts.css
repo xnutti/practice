@@ -230,3 +230,66 @@ img {
     padding-right: 20px;
 }
 
+/* задача 7. макет с несколькими обёртками */
+
+#site7 {
+    position: relative;
+    top: 20px;
+    font-family: Arial;
+}
+#site7 .wrapper7 {
+    margin-bottom: 30px;
+}
+#site7 .center7 {
+    width: 840px;
+    padding: 10px;
+    margin: 0 auto;
+}
+#site7 .wrapper7 h2 {
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 27px;
+}
+#site7 .wrapper7 p, #site7 .wrapper7 li {
+    margin-bottom: 10px;
+    text-align: justify;
+    font-size: 16px;
+}
+#site7 .wrapper7 li {
+    list-style-position: inside;
+}
+#header7 {
+    background: #008040;
+    color: white;
+}
+#header7 h1 {
+    font-size: 35px;
+    margin-bottom: 7px;
+    text-align: center;
+}
+#header7 p {
+    font-size: 21px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+#services7 {
+    background-color: white;
+}
+#contacts7 {
+    background-color: #C60304;
+    color: white;
+}
+#contacts7 p {
+    text-align: center;
+}
+#company7 {
+    background-color: white;
+}
+#footer7 {
+    padding-top: 100px;
+    background: #FF8040;
+    color: white;
+    text-align: center;
+    font-size: 13px;
+}
+
